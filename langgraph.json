@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "mathwizard": "./src/mathwizard.py:build_math_wizard"
+  },
+  "env": ".env"
+}
